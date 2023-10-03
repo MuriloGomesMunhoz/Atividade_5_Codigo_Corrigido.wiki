@@ -1,5 +1,5 @@
 
-Elabore um relatório que contenha os resultados da análise realizada. Enumere as imperfeições detectadas e indique os locais onde foram identificadas. Organize os defeitos de acordo com suas categorias e avalie sua gravidade.
+**_Elabore um relatório que contenha os resultados da análise realizada. Enumere as imperfeições detectadas e indique os locais onde foram identificadas. Organize os defeitos de acordo com suas categorias e avalie sua gravidade._**
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
